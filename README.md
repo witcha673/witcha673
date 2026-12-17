@@ -5,6 +5,11 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F472B6&center=true&vCenter=true&width=600&lines=Crafting+Worlds+%26+Interactive+Experiences;Where+Game+Mechanics+Meet+Visual+Art;Open+for+Game+Studio+Opportunities)](https://git.io/typing-svg)
 
+<br/>
+
+<!-- RPG Pixel Runner Animation -->
+<img src="./rpg-runner.svg" width="100%" alt="RPG Pixel Runner" />
+
 </div>
 
 ---
