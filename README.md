@@ -35,9 +35,7 @@ status:      "Open to Game Studio Roles & Collaborations"
 
 ---
 
-### `> FEATURED_QUESTS` *(Projects)*
-
-> *Tip: Replace these slots with your best playable demos, shaders, or game jam entries.*
+### `> FEATURED_QUESTS`
 
 | Project | Role | Highlight |
 | :--- | :--- | :--- |
